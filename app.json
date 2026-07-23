@@ -39,6 +39,13 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "4e3e2ef8-c47a-4ba0-8f41-8cab9f97ba8d"
+      }
+    },
+    "owner": "damoiskiis-team"
   }
 }
